@@ -1,0 +1,20 @@
+{
+  "configs": [
+    "configs/short_term/ETTh1_H6.json",
+    "configs/short_term/ETTh1_H12.json",
+    "configs/short_term/ETTh1_H18.json",
+    "configs/short_term/ETTm1_H6.json",
+    "configs/short_term/ETTm1_H12.json",
+    "configs/short_term/ETTm1_H18.json",
+    "configs/short_term/Weather_H6.json",
+    "configs/short_term/Weather_H12.json",
+    "configs/short_term/Weather_H18.json"
+  ],
+  "grid": {
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

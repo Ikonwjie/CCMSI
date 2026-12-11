@@ -1,0 +1,20 @@
+{
+  "configs": [
+    "configs/backbones/gpt2.json",
+    "configs/backbones/llama2.json",
+    "configs/backbones/qwen2.json"
+  ],
+  "grid": {
+    "ablation_module": [
+      "none",
+      "evidence_chain",
+      "selective_bridge",
+      "p2t_adapter"
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

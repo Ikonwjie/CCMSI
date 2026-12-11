@@ -1,0 +1,30 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json",
+    "configs/long_term/Weather.json",
+    "configs/long_term/Electricity.json"
+  ],
+  "overrides": {
+    "task": "sensitivity",
+    "sensitivity_axis": "single_low_rank",
+    "collect_diagnostics": true,
+    "output_dir": "results/prototype"
+  },
+  "grid": {
+    "mode_clusters": [
+      1,
+      32
+    ],
+    "pred_len": [
+      96,
+      192,
+      336,
+      720
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

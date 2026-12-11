@@ -1,0 +1,142 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json"
+  ],
+  "overrides": {
+    "task": "sensitivity",
+    "output_dir": "results/sensitivity"
+  },
+  "variants": [
+    {
+      "sensitivity_axis": "soft_vocab_topk",
+      "soft_vocab_topk": 2
+    },
+    {
+      "sensitivity_axis": "soft_vocab_topk",
+      "soft_vocab_topk": 4
+    },
+    {
+      "sensitivity_axis": "soft_vocab_topk",
+      "soft_vocab_topk": 6
+    },
+    {
+      "sensitivity_axis": "soft_vocab_topk",
+      "soft_vocab_topk": 8
+    },
+    {
+      "sensitivity_axis": "soft_vocab_topk",
+      "soft_vocab_topk": 10
+    },
+    {
+      "sensitivity_axis": "bridge_layers",
+      "bridge_layers": [
+        1
+      ]
+    },
+    {
+      "sensitivity_axis": "bridge_layers",
+      "bridge_layers": [
+        3
+      ]
+    },
+    {
+      "sensitivity_axis": "bridge_layers",
+      "bridge_layers": [
+        1,
+        3
+      ]
+    },
+    {
+      "sensitivity_axis": "bridge_layers",
+      "bridge_layers": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "sensitivity_axis": "bridge_layers",
+      "bridge_layers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "sensitivity_axis": "mode_clusters",
+      "mode_clusters": 16
+    },
+    {
+      "sensitivity_axis": "mode_clusters",
+      "mode_clusters": 24
+    },
+    {
+      "sensitivity_axis": "mode_clusters",
+      "mode_clusters": 32
+    },
+    {
+      "sensitivity_axis": "mode_clusters",
+      "mode_clusters": 40
+    },
+    {
+      "sensitivity_axis": "mode_clusters",
+      "mode_clusters": 48
+    },
+    {
+      "sensitivity_axis": "p2t_topk",
+      "p2t_topk": 1
+    },
+    {
+      "sensitivity_axis": "p2t_topk",
+      "p2t_topk": 3
+    },
+    {
+      "sensitivity_axis": "p2t_topk",
+      "p2t_topk": 5
+    },
+    {
+      "sensitivity_axis": "p2t_topk",
+      "p2t_topk": 7
+    },
+    {
+      "sensitivity_axis": "p2t_topk",
+      "p2t_topk": 9
+    },
+    {
+      "sensitivity_axis": "adapter_coop_weight",
+      "adapter_coop_weight": 0.005
+    },
+    {
+      "sensitivity_axis": "adapter_coop_weight",
+      "adapter_coop_weight": 0.01
+    },
+    {
+      "sensitivity_axis": "adapter_coop_weight",
+      "adapter_coop_weight": 0.05
+    },
+    {
+      "sensitivity_axis": "adapter_coop_weight",
+      "adapter_coop_weight": 0.1
+    },
+    {
+      "sensitivity_axis": "adapter_coop_weight",
+      "adapter_coop_weight": 0.5
+    }
+  ],
+  "grid": {
+    "pred_len": [
+      96,
+      192,
+      336,
+      720
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

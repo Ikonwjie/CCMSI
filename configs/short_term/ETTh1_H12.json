@@ -1,0 +1,9 @@
+{
+  "extends": "../long_term/ETTh1.json",
+  "task": "short_term",
+  "seq_len": 24,
+  "pred_len": 12,
+  "patch_len": 4,
+  "stride": 2,
+  "output_dir": "results/short_term"
+}

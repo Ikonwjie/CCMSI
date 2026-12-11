@@ -1,0 +1,10 @@
+{
+  "extends": "../long_term/ETTh1.json",
+  "task": "backbone",
+  "backbone_kind": "gpt2",
+  "backbone_path": "weights/gpt2",
+  "hidden_size": 768,
+  "batch_size": 16,
+  "eval_batch_size": 16,
+  "output_dir": "results/backbones"
+}

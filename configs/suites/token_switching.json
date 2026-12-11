@@ -1,0 +1,23 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json",
+    "configs/long_term/Weather.json",
+    "configs/long_term/Electricity.json"
+  ],
+  "overrides": {
+    "pred_len": 96,
+    "collect_diagnostics": true,
+    "output_dir": "results/token_switching"
+  },
+  "grid": {
+    "ablation_module": [
+      "none",
+      "evidence_chain"
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json",
+    "configs/long_term/Weather.json",
+    "configs/long_term/Electricity.json"
+  ],
+  "overrides": {
+    "task": "vocabulary",
+    "collect_diagnostics": true,
+    "output_dir": "results/vocabulary_gates"
+  },
+  "grid": {
+    "vocab_embedding_mode": [
+      "native",
+      "random"
+    ],
+    "pred_len": [
+      96,
+      192,
+      336,
+      720
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extends": "../long_term/ETTh2.json",
+  "task": "zero_shot",
+  "scale": true,
+  "channel_shared_revin": false,
+  "zero_shot_targets": [
+    "ETTm1",
+    "ETTm2"
+  ],
+  "output_dir": "results/zero_shot"
+}

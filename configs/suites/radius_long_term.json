@@ -1,0 +1,30 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json"
+  ],
+  "overrides": {
+    "task": "sensitivity",
+    "sensitivity_axis": "radius",
+    "output_dir": "results/radius",
+    "collect_diagnostics": true
+  },
+  "grid": {
+    "p2t_anchor_radius": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "pred_len": [
+      96,
+      192,
+      336,
+      720
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+BASELINE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+exec "${PYTHON:-python}" "$BASELINE_DIR/run.py" --suite m4 --models all "$@"

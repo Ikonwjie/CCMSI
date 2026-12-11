@@ -1,0 +1,36 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json",
+    "configs/long_term/ETTh2.json",
+    "configs/long_term/ETTm1.json",
+    "configs/long_term/ETTm2.json",
+    "configs/long_term/Weather.json",
+    "configs/long_term/Electricity.json",
+    "configs/long_term/Traffic.json"
+  ],
+  "overrides": {
+    "task": "vocabulary",
+    "output_dir": "results/vocabulary"
+  },
+  "grid": {
+    "vocab_embedding_mode": [
+      "native",
+      "random",
+      "learned_codebook",
+      "continuous",
+      "coordinate_shuffle",
+      "numerical"
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ],
+    "pred_len": [
+      96,
+      192,
+      336,
+      720
+    ]
+  }
+}

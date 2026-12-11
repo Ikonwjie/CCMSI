@@ -1,0 +1,19 @@
+{
+  "configs": [
+    "configs/zero_shot/ETTh1.json",
+    "configs/zero_shot/ETTh2.json"
+  ],
+  "grid": {
+    "pred_len": [
+      96,
+      192,
+      336,
+      720
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

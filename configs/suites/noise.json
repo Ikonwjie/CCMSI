@@ -1,0 +1,23 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json"
+  ],
+  "overrides": {
+    "task": "noise",
+    "pred_len": 96,
+    "output_dir": "results/noise"
+  },
+  "grid": {
+    "test_noise_factor": [
+      0,
+      0.1,
+      0.3,
+      0.5
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

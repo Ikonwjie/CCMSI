@@ -1,0 +1,32 @@
+{
+  "configs": [
+    "configs/long_term/ETTh1.json",
+    "configs/long_term/Weather.json",
+    "configs/long_term/ETTm2.json"
+  ],
+  "overrides": {
+    "task": "selection",
+    "output_dir": "results/selection"
+  },
+  "grid": {
+    "training_selection": [
+      "gumbel",
+      "argmax"
+    ],
+    "inference_selection": [
+      "argmax",
+      "gumbel"
+    ],
+    "pred_len": [
+      96,
+      192,
+      336,
+      720
+    ],
+    "seed": [
+      42,
+      43,
+      44
+    ]
+  }
+}

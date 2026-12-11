@@ -1,0 +1,10 @@
+{
+  "extends": "../long_term/ETTh1.json",
+  "task": "backbone",
+  "backbone_kind": "llama",
+  "backbone_path": "weights/Llama-2-7b-hf",
+  "hidden_size": 4096,
+  "batch_size": 1,
+  "eval_batch_size": 1,
+  "output_dir": "results/backbones"
+}

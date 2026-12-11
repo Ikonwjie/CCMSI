@@ -1,0 +1,10 @@
+{
+  "extends": "../long_term/ETTh1.json",
+  "task": "backbone",
+  "backbone_kind": "qwen2",
+  "backbone_path": "weights/Qwen2.5-0.5B",
+  "hidden_size": 896,
+  "batch_size": 1,
+  "eval_batch_size": 1,
+  "output_dir": "results/backbones"
+}

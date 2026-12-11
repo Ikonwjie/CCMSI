@@ -1,0 +1,31 @@
+Third-party source code retains its original licenses and copyright notices.
+Local adaptations include module imports, local model loading and experiment interfaces.
+
+timemixer: https://github.com/kwuking/TimeMixer.git
+timexer: https://github.com/thuml/TimeXer.git
+timecma: https://github.com/ChenxiLiu-HNU/TimeCMA.git
+s2ip: https://github.com/panzijie825/S2IP-LLM.git
+fsca: https://github.com/tokaka22/ICLR25-FSCA.git
+freqllm: https://github.com/biya0105/FreqLLM.git
+
+fsca
+We appreciate the following github repos a lot for their valuable code base or datasets:
+[[Time-LLM](https://github.com/KimMeen/Time-LLM/blob/main/README.md)][[One Fits All](https://github.com/DAMO-DI-ML/NeurIPS2023-One-Fits-All/tree/main?tab=readme-ov-file)][[TimesNet](https://github.com/thuml/Time-Series-Library)]
+
+timemixer
+We appreciate the following GitHub repos a lot for their valuable code and efforts.
+- Time-Series-Library (https://github.com/thuml/Time-Series-Library)
+- Autoformer (https://github.com/thuml/Autoformer)
+
+timexer
+We appreciate the following GitHub repos a lot for their valuable code and efforts.
+
+Reformer (https://github.com/lucidrains/reformer-pytorch)
+
+Informer (https://github.com/zhouhaoyi/Informer2020)
+
+Autoformer (https://github.com/thuml/Autoformer)
+
+Stationary (https://github.com/thuml/Nonstationary_Transformers)
+
+Time-Series-Library (https://github.com/thuml/Time-Series-Library)

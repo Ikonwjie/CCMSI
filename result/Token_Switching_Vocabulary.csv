@@ -1,0 +1,7 @@
+Dataset,Variant,Overall TSR (%),Smooth / Abrupt TSR (%),Adjacent Drift,Distinct Tokens V_{used},Avg. Tokens / Seq. (M=11)
+ETTh1,w/o TCARM,64.42,60.53 / 79.96,0.3762,"1,482",5.96
+ETTh1,Full CCMSI,37.58,29.97 / 68.04,0.2138,"1,135",4.05
+Weather,w/o TCARM,61.69,57.48 / 78.53,0.3379,"2,194",5.74
+Weather,Full CCMSI,34.11,26.52 / 64.47,0.1863,"1,648",3.79
+Electricity,w/o TCARM,70.10,66.49 / 84.53,0.4177,"3,426",6.52
+Electricity,Full CCMSI,39.73,32.04 / 70.48,0.2241,"2,584",4.21

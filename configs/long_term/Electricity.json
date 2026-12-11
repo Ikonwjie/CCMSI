@@ -1,0 +1,9 @@
+{
+  "extends": "../base.json",
+  "data": "Electricity",
+  "root_path": "dataset/electricity",
+  "data_path": "electricity.csv",
+  "enc_in": 321,
+  "batch_size": 1,
+  "eval_batch_size": 1
+}
